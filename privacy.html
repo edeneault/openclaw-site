@@ -35,12 +35,16 @@
     processed by the AI model that answers the owner's questions; nothing else from the mailbox is.
     It uses that data only to provide the owner's own assistant features, such as daily summaries,
     alerts and answers to the owner's questions.</p>
-  <p>openclaw also asks for read-only access to the metadata of the owner's Google Drive files: their
-    names, types, sizes, dates, folders and sharing, never their content. Once a week it lists that
-    metadata to keep a catalogue of the owner's Drive and sends the owner a summary in Telegram, so
-    the owner can organize their files. When the owner asks, the AI model sees totals and the names of
-    the owner's own folders, never the names of files or anything shared with the owner by others.
-    openclaw cannot open, move, rename, share or delete any Drive file.</p>
+  <p>openclaw also asks for read-only access to the owner's Google Drive. Once a week it lists the
+    names, types, sizes, dates, folders and sharing of the owner's files to keep a catalogue and sends
+    the owner a summary in Telegram. When the owner asks about their files, it searches Drive and reads
+    the text of the documents it needs, up to 8,000 characters each, to answer; those documents and
+    the answer are processed by the AI model and shown to the owner in Telegram. Nothing else from
+    Drive is.</p>
+  <p>With a separate permission, openclaw can move and rename the owner's files and create folders in
+    the owner's Drive, only when the owner asks. It first shows the owner every change in Telegram,
+    and makes them only after the owner approves them there. It never deletes, trashes, shares or
+    uploads a file, or changes a file's content.</p>
   <p>With a second, separate permission, openclaw can send an email from the owner's Gmail and
     create or change events on the owner's primary Google Calendar, only when the owner asks. It
     first shows the owner the whole email or event in Telegram, and does it only after the owner
