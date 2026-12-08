@@ -11,11 +11,14 @@ and infrastructure live elsewhere, in a private repository.
 The site is static: plain HTML and inline CSS, with no JavaScript, cookies, trackers or external
 resources.
 
-It's served by GitHub Pages from the `main` branch, at the repository root:
+It's served by GitHub Pages from the `main` branch, at the repository root, on the custom domain
+in `CNAME` (`deneaultlabs.com`). The old `edeneault.github.io/openclaw-site/` addresses redirect
+there. Google's branding review needs a home page on a domain verified in Search Console as a Domain
+property, which a github.io address can't be:
 
-- https://edeneault.github.io/openclaw-site/
-- https://edeneault.github.io/openclaw-site/privacy.html
-- https://edeneault.github.io/openclaw-site/terms.html
+- https://deneaultlabs.com/
+- https://deneaultlabs.com/privacy.html
+- https://deneaultlabs.com/terms.html
 
 The home page must stay public and describe the app, with links to the privacy policy and terms:
 Google's OAuth branding review rejects a home page that reads as being behind a sign-in. The app
